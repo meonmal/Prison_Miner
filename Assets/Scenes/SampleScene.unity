@@ -627,6 +627,7 @@ GameObject:
   - component: {fileID: 1257065097}
   - component: {fileID: 1257065101}
   - component: {fileID: 1257065103}
+  - component: {fileID: 1257065104}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -780,6 +781,22 @@ MonoBehaviour:
   rockLayer:
     serializedVersion: 2
     m_Bits: 64
+--- !u!114 &1257065104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1257065096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea83bbc3209031d41a41cfb1e6a5eb37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  stackPrefab: {fileID: 4452057439989304878, guid: 16eafbd6f0e8c1a4f9a3b8ca62f476fc, type: 3}
+  maxStack: 10
+  stackSpacing: 0.3
+  stackHeight: 0.5
 --- !u!1 &1366816227
 GameObject:
   m_ObjectHideFlags: 0
@@ -1253,9 +1270,9 @@ SceneRoots:
   m_Roots:
   - {fileID: 963194228}
   - {fileID: 705507995}
+  - {fileID: 1491045908}
   - {fileID: 1257065100}
   - {fileID: 1366816231}
   - {fileID: 1205861064}
   - {fileID: 1498612803}
-  - {fileID: 1491045908}
   - {fileID: 74197711}

@@ -16,6 +16,12 @@ public class Player : MonoBehaviour
     private float mineTimer;
     private MineableRock currentTarget;
     private int resourceCount;
+    private PlayerStack playerStack;
+
+    private void Awake()
+    {
+        playerStack = GetComponent<PlayerStack>();
+    }
 
     private void Update()
     {
@@ -33,6 +39,7 @@ public class Player : MonoBehaviour
         {
             mineTimer = 0f;
             currentTarget.Mine(this);
+            playerStack.AddStack();
         }
     }
 

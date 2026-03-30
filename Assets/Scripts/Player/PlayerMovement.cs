@@ -11,10 +11,12 @@ public class PlayerMovement : MonoBehaviour
 
     private Vector3 moveInput;
     private Rigidbody rigid;
+    private PlayerStack playerStack;
 
     private void Awake()
     {
         rigid = GetComponent<Rigidbody>();
+        playerStack = GetComponent<PlayerStack>();
     }
 
     private void FixedUpdate()
@@ -29,6 +31,12 @@ public class PlayerMovement : MonoBehaviour
         Vector3 velocity = moveInput * moveSpeed;
 
         rigid.velocity = velocity;
-    }
 
+        if (moveInput.sqrMagnitude > 0.0001f)
+        {
+            playerStack.SetMoveDirection(moveInput.normalized);
+
+            transform.forward = moveInput.normalized;
+        }
+    }
 }
